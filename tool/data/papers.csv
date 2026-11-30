@@ -6,8 +6,8 @@ Carey2018_LimnolOceanogrLetters.pdf,Oxygen dynamics control the burial of organi
 Carey2022_GlobalChangeBiology.pdf,"Anoxia decreases the magnitude of the carbon, nitrogen, and phosphorus sink in freshwaters",https://doi.org/10.1111/gcb.16228
 Carey2022_InlandWaters.pdf,"Advancing lake and reservoir water quality management with near-term, iterative ecological forecasting",https://doi.org/10.1080/20442041.2020.1816421
 Carey2026_Ecology.pdf,High-frequency monitoring data reveal substantial variability in the intrinsic predictability of ecosystem dynamics,https://doi.org/10.1002/ecy.70292
-Chen2016_AFMC.pdf,Modelling the Effect of Artificial Mixing on Thermal Stability and Substance Transport in a Drinking-water Reservoir Using a 3D Hydrodynamic Model,
-Chen2016_AHMT.pdf,Predicting the performance of an epilimnetic bubble-plume mixer in a shallow reservoir using a three-dimensional hydrodynamic model,
+Chen2016_AFMC.pdf,Modelling the Effect of Artificial Mixing on Thermal Stability and Substance Transport in a Drinking-water Reservoir Using a 3D Hydrodynamic Model, https://carey.biol.vt.edu/wp-content/uploads/2013/09/Chen_etal_2016_FluidMechanics.pdf
+Chen2016_AHMT.pdf,Predicting the performance of an epilimnetic bubble-plume mixer in a shallow reservoir using a three-dimensional hydrodynamic model, https://carey.biol.vt.edu/wp-content/uploads/2013/09/Chen_etal_2016_AHMT.pdf
 Chen2017_WaterResourcesResearch.pdf,A coupled three-dimensional hydrodynamic model for predicting hypolimnetic oxygenation and epilimnetic mixing in a shallow eutrophic reservoir,https://doi.org/10.1002/2016WR019279
 Chen2018_EcologicalEngineering.pdf,Effectiveness of a bubble-plume mixing system for managing phytoplankton in lakes and reservoirs,https://doi.org/10.1016/j.ecoleng.2018.01.002
 Chen2018_WaterResourcesResearch.pdf,Three-Dimensional Effects of Artificial Mixing in a Shallow Drinking-Water Reservoir,https://doi.org/10.1002/2017WR021127
@@ -47,7 +47,7 @@ McClure2021_Ecosystems.pdf,Ecosystem-Scale Oxygen Manipulations Alter Terminal E
 McClure2021_FrontiersEnvironSci.pdf,Iterative Forecasting Improves Near-Term Predictions of Methane Ebullition Rates,https://doi.org/10.3389/fenvs.2021.756603
 Munger2016_WaterResearch.pdf,Effectiveness of hypolimnetic oxygenation for preventing accumulation of Fe and Mn in a drinking water reservoir,https://doi.org/10.1016/j.watres.2016.09.038
 Munger2019_LakeReservoirManagement.pdf,Oxygenation and hydrologic controls on iron and manganese mass budgets in a drinking-water reservoir,https://doi.org/10.1080/10402381.2018.1545811
-Neog2025_ICML.pdf,Toward Scientific Foundation Models for Aquatic Ecosystems,
+Neog2025_ICML.pdf,Toward Scientific Foundation Models for Aquatic Ecosystems,https://openreview.net/pdf?id=hxMPNdhfIO
 Neog2026_TMLR.pdf,Investigating a Model-Agnostic and Imputation-Free Approach for Irregularly-Sampled Multivariate Time-Series Modeling,https://doi.org/10.48550/arXiv.2502.15785
 Olsson2024_WaterResourcesResearch.pdf,A Multi-Model Ensemble of Baseline and Process-Based Models Improves the Predictive Skill of Near-Term Lake Forecasts,https://doi.org/10.1029/2023WR035901
 Park2024_IEEEeScience.pdf,FaaSr: Cross-Platform Function-as-a-Service Serverless Scientific Workflows in R,https://doi.org/10.1109/e-Science62913.2024.10678660
